@@ -1,0 +1,21 @@
+{
+  "data/displayed_runs.csv": "b27b7f131bd61cf17152a62f9ef125036967d2fc6086408dc29dd931e374bc19",
+  "data/panel_cohort.csv": "ccfc8ca8be0c690e186ec2da94aab804564fedb857c29ea2fe0d63d4d464af45",
+  "data/panel_exclusions.csv": "7f3e93d8fc0cabf71c65f7090717608ad0d238056b20c81bbd66f3cd100020d0",
+  "data/rb.csv": "9a76a37a2d08fc6cdddc1929593bf8d62cdd654d8fa8f2c912f1f591caf5aa21",
+  "data/vl.csv": "8a6f0d6ab91599389bb280ab2afbe6700959a12afba01072894bdba3b305ae3e",
+  "results/contributions_plus_Llama_InternVL.csv": "3ccecf01d18cc82ef68e87776bb17f17df8abfae36a56e8c98cf3d0ad6c5264d",
+  "results/contributions_plus_QwenMax.csv": "f96abd58fd58a524169615d66f9446c58703a36d72406f1c4ef4fe5fa894d40c",
+  "results/contributions_trio.csv": "8d50e1427395127723a6bc54227c00f133bbad52c29d4475e4de9d45b576aabe",
+  "results/diagnostics.csv": "73cf8729e4cc993aad9c95b235fd8896973cc3494359cfa7bb55af718a59166b",
+  "results/judges_and_pairs.csv": "f33b863fae826bd7c469a3630f7535f1e0d0b4c2140310e72685ef388ee50b83",
+  "results/pairs_native.csv": "eda2fad57092a9d4e59fbac0782b80b6dc713488896b451a41f6a92555bc9df9",
+  "results/pairwise.csv": "59514ca0ed5bbf192b7534f9e4ff22dff13515ff133857961070f36c5a79965c",
+  "results/robustness.csv": "265bbe56c72bd23ca6f3db6d105b7b9efa34a4d550ea697e36b0b33f210dcb07",
+  "results/sensitivity.csv": "2046806e3b44282ea5a0fa5fb03f6324a271cdd19707ebd3d1e408efe3aea61a",
+  "results/split_check.csv": "a28294e24d06ec5c11131f8c5e3b2f7a493b5d7d3a1cbbaa30a52febbf5068ef",
+  "results/third_judge.csv": "e6ede08e3720f5db0881c226a1617c5244bfe0fc0d3a1a01c8be6bac901cb91f",
+  "results/thresholds.csv": "a5be5fb65c3199800f1cdf3f01d8b73438e66d92a28f082d78456982e3cd849f",
+  "results/transfer.csv": "858a63b2cf6f3629ab615f6f49b05b63223f20f7ce2312492d3e901f3f43dd56",
+  "results/vl_by_source.csv": "47463be94835a488aced2add0561447f1c444ef4e4ad08dc129258c9cb5a1142"
+}
