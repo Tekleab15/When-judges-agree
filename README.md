@@ -66,6 +66,19 @@ python -m when_judges_agree inspect --row 59
 
 Row 2 shows a unanimous decision. Rows 19 and 59 show how requiring the third vote can remove an error or a correct decision. The inspector displays each member's reconstructed vote, the majority, the reference, and the source-calibrated acceptance decision. The letters refer to stored candidates after reversing display swaps.
 
+### Export RLAIF-V images and judgments
+
+After `reproduce`, run the [RLAIF-V audit](audit_rlaif.py) from the repository root. The first command works even if your terminal is inside the `when_judges_agree/` package.
+
+```bash
+cd "$(git rev-parse --show-toplevel)"
+python audit_rlaif.py --work work --rows 3 27 170 126 87 123 127 160 19 59
+```
+
+The helper recounts the full aligned RLAIF-V subset. The row list controls only which examples it exports. The pinned inputs yield 52 disagreements among 107 unanimous decisions. Row 59 is a split vote and is excluded from that count.
+
+Open `work/rlaif_check/` for the full `rlaif_votes.csv` and a JPEG and JSON per requested row. The JSON includes both answers, the reference, archived GPT-4o and Claude judgments and the JEV aggregate score. These exports stay local. If you used custom paths, pass the same `--work` and `--inputs` directories you used for reproduction.
+
 ## 5. Read the results
 
 Start with `work/report/summary.md`. On General, the vision trio accepts a larger share of decidable comparisons than on the evaluation portion of the source tasks. Its accepted error also rises. The [methods guide](METHODS.md) explains how to distinguish higher baseline error from the loss of filtering benefit, then trace the effect back to dissenting judges.
