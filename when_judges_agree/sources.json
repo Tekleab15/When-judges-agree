@@ -1,0 +1,44 @@
+[
+  {
+    "filename": "rb2_tulu.json",
+    "url": "https://huggingface.co/datasets/allenai/reward-bench-2-results/resolve/b19c7033e964187d12e74a43a07f2d727a3d37e5/eval-set-scores/allenai/Llama-3.1-Tulu-3-8B-RM.json",
+    "sha256": "06bde459f30a0855558a927ea1dcbf32905971a4bc0716a7625e1d09c0b937e6",
+    "size": 15565888
+  },
+  {
+    "filename": "rb2_skywork_qwen.json",
+    "url": "https://huggingface.co/datasets/allenai/reward-bench-2-results/resolve/b19c7033e964187d12e74a43a07f2d727a3d37e5/eval-set-scores/Skywork/Skywork-Reward-V2-Qwen3-8B.json",
+    "sha256": "0f8921f28f04e4449ec85f1e528dd9b326b211f8a87e3894833d8ba24d6ec574",
+    "size": 15983955
+  },
+  {
+    "filename": "rb2_internlm.json",
+    "url": "https://huggingface.co/datasets/allenai/reward-bench-2-results/resolve/b19c7033e964187d12e74a43a07f2d727a3d37e5/eval-set-scores/internlm/internlm2-7b-reward.json",
+    "sha256": "eb22aadb807f70cca8fc6769c1e13fb26759fa0495e163b8ae884dbbe26c7616",
+    "size": 15905401
+  },
+  {
+    "filename": "rb2_gold.parquet",
+    "url": "https://huggingface.co/datasets/allenai/reward-bench-2/resolve/7ff08853b0d5686e79b13fda8677024f566a104a/data/test-00000-of-00001.parquet",
+    "sha256": "c8ec60efbd75d2f9dcba4121e6101f7a6015abc38a34e034ae2c7ae886265958",
+    "size": 6973189
+  },
+  {
+    "filename": "inference_results.zip",
+    "url": "https://huggingface.co/datasets/MMInstruction/VL-RewardBench/resolve/0e6e62701eba92818a69ce95af0ed7aa0648b176/inference_results.zip",
+    "sha256": "ebdc96f7de11eedf932f1e70f9a5ddfd823f30af7e6a4f21a9f04e150840f087",
+    "size": 85056502
+  },
+  {
+    "filename": "test-00000-of-00001.parquet",
+    "url": "https://huggingface.co/datasets/MMInstruction/VL-RewardBench/resolve/0e6e62701eba92818a69ce95af0ed7aa0648b176/data/test-00000-of-00001.parquet",
+    "sha256": "500a33ecbeb6ddd4cbbb6de24b325815330c75c1f7b14e3043c1418fd285fb59",
+    "size": 96842210
+  },
+  {
+    "filename": "results.json",
+    "url": "https://raw.githubusercontent.com/yuhai-china/JEV-27B-DEMO/403b9662a76ef621ecbf3224d6b2b4e1a205701c/09-multimodal-judge/results.json",
+    "sha256": "e6e1f293e2a61028d9614186a421ac376c0a94ff5971884442ac89b6339525bf",
+    "size": 191231
+  }
+]
