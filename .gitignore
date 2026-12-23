@@ -1,0 +1,30 @@
+# Input archives, extracted votes and generated reports stay local.
+/work/
+/inputs/
+/data/
+/results/
+/reports/
+*.parquet
+*.jsonl
+*.csv
+*.zip
+*.pdf
+results.json
+
+# Local Python environment and tooling
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+build/
+dist/
+.ipynb_checkpoints/
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
