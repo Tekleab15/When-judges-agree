@@ -54,6 +54,33 @@ The first run downloads about 226 MiB of [pinned public inputs](when_judges_agre
 
 If the snapshots are already on your machine, use `python -m when_judges_agree reproduce --offline --inputs /path/to/cache`. The filenames must match the manifest, including `results.json` for JEV. Use `--work DIR` to isolate runs. Keep the same work directory between steps.
 
+### Verify the six raw-data claims in a fresh directory
+
+Use the existing environment and the seven cached inputs. If inputs are missing, run the fetch step above. Keep any mismatched cache intact and use a separate directory for a fresh download. The verifier runs offline.
+
+```bash
+python -m when_judges_agree.audit_raw check
+python -m when_judges_agree.audit_raw run
+```
+
+The first command checks all file sizes and SHA-256 digests. The second repeats preflight, rebuilds five data tables in a private new directory under `work/raw_checks/`, re-reads the original releases and checks the five table hashes against `expected.json`. It never uses the existing `work/data/` or `work/results/`. Both commands accept `--inputs DIR`. For the primary analysis and all 19 file checks in the same fresh run, use `run --full` instead of `run`.
+
+| Check | Expected evidence |
+| --- | --- |
+| `text_join` | Match all 1,865 ordered prompt and candidate sets per model. Recount the 1,763 retained rows, including 10 incomplete, 119 three-way splits and 1,634 majorities. |
+| `id_differences` | After content alignment, expect 0, 10 and 10 trace ID discrepancies in sorted order. Report each model separately. Historical diagnostic. |
+| `ties` | Exclude 102 Ties rows. Verify one preferred and three rejected slots in every remaining row. |
+| `repeated_rejected` | Expect three retained rows with duplicates among rejected strings. Count preferred/rejected overlap separately. Historical diagnostic. |
+| `jev_alignment` | Check 1,247 ordered IDs and reference orientations, five fields on 1,194 aligned rows and six score ties, four aligned. |
+| `archive_flags` | Decode displayed orders and agreement flags. Reconcile 1,250 comparisons with 55 unmatched, one label conflict, 1,194 aligned and 1,171 complete trios. Verify 56,014 aligned runs across five archived models. |
+
+Read the printed path to `raw_claims.json` for the expected and observed counts. Keep the original archives, votes and local data directories private. The audit shares the project's text rendering templates. It cannot verify unrecorded model inputs, recover separate JEV order scores or independently determine human preference labels.
+
+- **PASS (0)** means all six checks and all five data hashes match. A successful preflight alone only checks release files.
+- **REVIEW (2)** means only a historical count differs. Inspect the receipt before reporting it.
+- **FAIL (1)** or a stopped run requires investigation. Missing checks are unverified. Check the filenames and release hashes before interpreting a discrepancy.
+- **Primary analysis NOT_RUN** is expected in the quick run. Use `run --full` to include that stage. This checks the primary pipeline only.
+
 ## 4. Inspect actual votes
 
 After running the audit, compare the following zero-based rows of the pinned vision reference split.
